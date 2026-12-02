@@ -62,3 +62,50 @@
     color: #174785;
     text-decoration: underline;
 }
+
+.register-content {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.offered-list {
+    flex: 3;
+    min-width: 600px;
+}
+
+.registered-panel {
+    flex: 1;
+    min-width: 250px;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.registration button {
+    background-color: #174785;
+    color: white;
+    padding: 5px 12px;
+    cursor: pointer;
+}
+
+.registration .drop-button {
+    background-color: #b22222;
+    margin-left: 10px;
+}
+
+.registered-panel li {
+    border-bottom: 1px solid #ccc;
+    padding: 8px 0;
+}
+
+.message-area {
+    min-height: 25px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.offered-list td,
+.offered-list th {
+    padding: 7px;
+}
