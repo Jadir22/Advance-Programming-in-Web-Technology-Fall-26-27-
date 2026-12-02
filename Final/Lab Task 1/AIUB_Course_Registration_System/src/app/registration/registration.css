@@ -1,0 +1,41 @@
+.registration {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.registration nav {
+    background-color: #174785;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.registration nav a {
+    color: white;
+    margin-right: 25px;
+}
+
+.registration h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.registration h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.registration ol {
+    list-style: decimal;
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.start-button {
+    display: inline-block;
+    background-color: #174785;
+    color: white;
+    padding: 10px 15px;
+}
