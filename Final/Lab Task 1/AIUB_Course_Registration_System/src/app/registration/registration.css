@@ -39,3 +39,26 @@
     color: white;
     padding: 10px 15px;
 }
+
+.registration table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.registration th,
+.registration td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.registration th {
+    background-color: #174785;
+    color: white;
+}
+
+.registration td a {
+    color: #174785;
+    text-decoration: underline;
+}
